@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "DuckDB",
+            "name": "zippto",
+            "database": "${workspaceFolder:zippto-night-owl}/zippto.duckdb"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
