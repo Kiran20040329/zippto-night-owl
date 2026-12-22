@@ -1,0 +1,6 @@
+metric,control,free_delivery,difference,lift_pct
+Conversion (night buyers / users),0.2118,0.2153,0.0035,1.6675
+Night orders per user,0.6501,0.7467,0.0966,14.855
+"AOV, night order (Rs)",474.5427,475.5359,0.9932,0.2093
+"Margin per night order, pre-store (Rs)",61.9853,37.2584,-24.7269,-39.8916
+"Night margin per user, pre-store (Rs)",40.2984,27.8211,-12.4774,-30.9625
