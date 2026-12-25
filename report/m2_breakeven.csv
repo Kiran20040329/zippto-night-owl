@@ -1,0 +1,6 @@
+city,night_orders,contribution_before_store_per_order,store_cost_pool,breakeven_orders,actual_vs_breakeven_pct
+Hyderabad,5061.0,49.65,515200.0,10377.0,48.8
+Mumbai,8973.0,48.01,515200.0,10731.0,83.6
+Gurugram,5239.0,47.68,515200.0,10805.0,48.5
+Bengaluru,10070.0,49.39,515200.0,10431.0,96.5
+All,29343.0,48.71,2060800.0,42308.0,69.4
